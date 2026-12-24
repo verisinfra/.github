@@ -10,7 +10,7 @@
 
 Drop-in SDKs for face capture, liveness detection, document OCR, and face matching - one API key, zero biometric images stored.
 
-[Get a free sandbox key](https://verisinfra.com) · [Documentation](https://verisinfra.com/docs) · [Blog](https://verisinfra.com/blog)
+[Get a free sandbox key](https://verisinfra.com) · [Documentation](https://docs.verisinfra.com) · [Blog](https://verisinfra.com/blog)
 
 </div>
 
@@ -18,8 +18,8 @@ Drop-in SDKs for face capture, liveness detection, document OCR, and face matchi
 
 ## What you can build with Veris
 
-**Global KYC and onboarding**
-Capture and verify government-issued IDs (passport, national ID, driver's licence, residence permits), confirm liveness, and match faces in a single flow.
+**KYC and onboarding**
+Confirm a live person at sign-up and match their face to the photo on their ID. Veris Scan also reads Nigerian ID documents on the phone.
 
 **Step-up authentication**
 Replace weak methods like SMS OTP with biometric confirmation for high-risk actions - transfers, withdrawals, account changes.
@@ -37,27 +37,26 @@ Detect spoofing attempts, prevent account takeovers, and reduce identity fraud w
 Every verification result is cryptographically signed (ECDSA) - tamper-proof proof for audits and regulatory reviews.
 
 **Cross-platform identity layer**
-One identity signal across mobile apps, web apps, POS systems, and embedded devices.
+The same check in Android, iOS, Flutter and React Native apps, confirmed by one call from your server.
 
 ---
 
 ## SDKs and tools
 
-| | Repository | Description |
-|---|---|---|
-| 📦 | [veris-flutter-wrapper](https://github.com/verisinfra/veris-flutter-wrapper) | Flutter integration guide for Veris Capture |
-| 📦 | [veris-node-sdk](https://github.com/verisinfra/veris-node-sdk) | Node.js SDK for Veris Compare |
-| 📦 | [veris-capture-ios](https://github.com/verisinfra/veris-capture-ios) | Native iOS SDK |
-| 🔜 | [veris-react-native-wrapper](https://github.com/verisinfra/veris-react-native-wrapper) | React Native wrapper - coming soon |
-| 🔜 | [veris-android-wrapper](https://github.com/verisinfra/veris-android-wrapper) | Native Android SDK - coming soon |
-| 🔜 | [veris-ios-wrapper](https://github.com/verisinfra/veris-ios-wrapper) | Native iOS wrapper - coming soon |
-| 🧪 | [veris-examples](https://github.com/verisinfra/veris-examples) | Sample apps - KYC flows and standalone face comparison |
+| Repository | Description |
+|---|---|
+| [veris-flutter-capture](https://github.com/Veris-Lab/veris-flutter-capture) | Veris Capture for Flutter |
+| [veris-react-native-capture](https://github.com/Veris-Lab/veris-react-native-capture) | Veris Capture for React Native |
+| [veris-capture-ios-sdk](https://github.com/Veris-Lab/veris-capture-ios-sdk) | Veris Capture for iOS |
+| [Android](https://docs.verisinfra.com/capture/android) | Veris Capture for Android, from Maven Central |
+| [veris-node-sdk](https://github.com/Veris-Lab/veris-node-sdk) | Match two faces from Node.js |
+| [veris-examples](https://github.com/Veris-Lab/veris-examples) | Working examples |
 
 ---
 
 ## Developer resources
 
-- **Documentation** - https://verisinfra.com/docs
+- **Documentation** - https://docs.verisinfra.com
 - **Blog** - https://verisinfra.com/blog
 - **Sandbox** - Free at https://verisinfra.com - no KYC, instant access after email verification
 - **Support** - hello@verisinfra.com

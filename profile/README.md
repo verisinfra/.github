@@ -19,7 +19,7 @@ Drop-in SDKs for face capture, liveness detection, document OCR, and face matchi
 ## What you can build with Veris
 
 **KYC and onboarding**
-Confirm a live person at sign-up and match their face to the photo on their ID. Veris Scan also reads Nigerian ID documents on the phone.
+Confirm a live person at sign-up and match their face to the photo on their ID. Veris Scan also reads African passports, ID cards and bills on the phone.
 
 **Step-up authentication**
 Replace weak methods like SMS OTP with biometric confirmation for high-risk actions - transfers, withdrawals, account changes.
